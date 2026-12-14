@@ -6,6 +6,8 @@
 Version History
 ##################
 
+.. towncrier release notes start
+
 .. _lsst.ts.rotgui-0.5.5:
 
 -------------
